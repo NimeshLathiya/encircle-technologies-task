@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimesh Lathiya Task</title>
+    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/style.css">
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+
+
+    <main>
+
+<!-- Overlay -->
+<div id="overlay"
+  class="fixed inset-0 bg-black/40 backdrop-blur-sm opacity-0 invisible transition-all duration-500 z-40">
+</div>
+
+<!-- Sidebar -->
+<div id="sidebar"
+  class="fixed top-0 right-0 h-full w-[849px] bg-[#66686c] text-white
+         transform translate-x-full transition-transform duration-700 ease-in-out
+         z-60 px-20 py-16 flex flex-col justify-between">
+
+  <!-- Top Section -->
+  <div>
+
+    <!-- Top Header -->
+  <div class="flex justify-between items-start mb-24 relative">
+
+
+
+
+
+      <!-- Logo -->
+      <div>
+        <img src="assets/images/favicon.png" alt="logo" class="w-auto ">
+      </div>
+
+      <!-- Book Now -->
+      <div class="text-center">
+        <a href="#"
+          class="text-xs tracking-widest relative 
+                 before:content-[''] before:block before:w-[85px] before:h-[1px] 
+                 before:bg-white before:mx-auto before:mb-2
+                 after:content-[''] after:block after:w-[85px] after:h-[1px] 
+                 after:bg-white after:mx-auto after:mt-2 text-white">
+          BOOK NOW
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="grid grid-cols-2 gap-[62px]">
+
+      <!-- Left Menu -->
+      <ul class="space-y-8 lg:text-[45px] font-light leading-snug">
+        <li class="flex items-center gap-3 text-white">
+          <span class="text-xl lg:text-[45px]">•</span> Our Collection
+        </li>
+        <li class="text-white/50">Locations</li>
+        <li class="text-white/50">Offers</li>
+        <li class="text-white/50">Itineraries</li>
+        <li class="text-white/50">Dining</li>
+        <li class="text-white/50">Conservation</li>
+      </ul>
+
+      <!-- Right Locations -->
+      <div class="space-y-10 text-gray-200">
+
+        <div>
+          <h4 class="text-lg sm:text-[26px]">Nairobi</h4>
+          <p class="text-sm sm:text-[16px] text-white/50">Capital of Kenya</p>
+        </div>
+
+        <div>
+          <h4 class="text-lg sm:text-[26px]">Ol Seki Mara</h4>
+          <p class="text-sm sm:text-[16px] text-white/50">Masai Mara Reserve</p>
+        </div>
+
+        <div>
+          <h4 class="text-lg sm:text-[26px]">Watamu</h4>
+          <p class="text-sm sm:text-[16px] text-white/50">Kenyan Coast, North of Mombasa</p>
+        </div>
+
+        <div>
+          <h4 class="text-lg sm:text-[26px]">Eden Residences</h4>
+          <p class="text-sm sm:text-[16px] text-white/50">Nairobi National Park</p>
+        </div>
+
+        <div>
+          <h4 class="text-lg sm:text-[26px]">Richard’s Camp</h4>
+          <p class="text-sm sm:text-[16px] text-white/50">Maasai Mara Reserve</p>
+        </div>
+
+        <div>
+          <h4 class="text-lg sm:text-[26px]">The Retreat</h4>
+          <p class="text-sm sm:text-[16px] text-white/50">Kigali, Rwanda</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Bottom Nav -->
+  <div class="flex gap-10 text-base tracking-wide uppercase">
+    <a href="#">ABOUT US</a>
+    <a href="#">FAQ</a>
+    <a href="#">RATES</a>
+    <a href="#">GALLERY</a>
+    <a href="#">PRESS</a>
+    <a href="#">STORIES</a>
+    <a href="#">CONTACT US</a>
+  </div>
+
+</div>
+
+
+
+<header>
+
+    
+    <!-- Navbar Start -->
+
+    <nav
+  id="navbar"
+  class="fixed top-0 left-0 w-full transition-all duration-500 z-50 bg-transparent"
+>
+
+
+      <div
+
+        class="flex lg:justify-around justify-between max-lg:hidden items-center max-w-[1440px] mx-auto py-[40px] px-[80px] py-0"
+
+      >
+
+       
+
+      
+        <div class="hidden items-center lg:flex space-x-[248px]">
+
+          <a id="menuBtn"
+  class="cursor-pointer text-white text-xl font-medium transition encode relative w-[40px] h-[24px] flex items-center">
+
+  <!-- Hamburger -->
+  <svg id="hamburgerIcon" width="30" height="18" viewBox="0 0 30 18" fill="none"
+       class="absolute transition-opacity duration-300">
+    <rect width="30" height="2" fill="currentColor"/>
+    <rect y="8" width="20" height="2" fill="currentColor"/>
+    <rect y="16" width="12" height="2" fill="currentColor"/>
+  </svg>
+
+  <!-- Close Icon -->
+  <svg id="closeIcon" width="24" height="24" fill="none"
+       class="absolute opacity-0 transition-opacity duration-300"
+       stroke="currentColor" stroke-width="2">
+    <line x1="4" y1="4" x2="20" y2="20"/>
+    <line x1="20" y1="4" x2="4" y2="20"/>
+  </svg>
+
+</a>
+
+
+
+
+  <a
+
+            class="text-white encode text-xl font-medium  transition"
+
+            href=""
+
+            ><img src="assets/images/header-text.png"  id="navLogo" alt=""></a
+
+          >
+        
+
+          <div class=" flex items-center justify-center ">
+  <a
+    href="#"
+    class="text-white text-sm font-semibold tracking-widest relative 
+           before:content-[''] before:block before:w-[105px] before:h-[2px] 
+           before:bg-white before:mx-auto before:mb-3
+           after:content-[''] after:block after:w-[105px] after:h-[2px] 
+           after:bg-white after:mx-auto after:mt-3
+            transition duration-300 text-center"
+  >
+    BOOK NOW
+  </a>
+</div>
+
+
+        
+
+
+
+        
+
+        </div>
+
+      </div>
+
+      <!-- Mobile Navbar -->
+<div class="flex lg:hidden items-center justify-between px-6 py-7">
+
+  <!-- Hamburger -->
+  <button id="mobileMenuBtn" class="text-white">
+    <svg width="24" height="18" viewBox="0 0 24 18" fill="none">
+      <rect width="24" height="2" fill="currentColor"/>
+      <rect y="8" width="18" height="2" fill="currentColor"/>
+      <rect y="16" width="12" height="2" fill="currentColor"/>
+    </svg>
+  </button>
+
+  <!-- Center Logo -->
+  <img src="assets/images/header-text.png" class="h-4 max-[375px]:h-2">
+
+  <!-- Book Now -->
+  <a href="#" class="text-xs tracking-widest text-white relative
+     before:content-[''] before:block before:w-full before:h-[1px]
+     before:bg-white before:mb-1
+     after:content-[''] after:block after:w-full after:h-[1px]
+     after:bg-white after:mt-1">
+    BOOK NOW
+  </a>
+
+</div>
+
+
+    </nav>
+
+    <!-- Navbar End -->
+
+
+    <!-- sidebar code Start -->
+
+    <!-- Mobile Menu Overlay -->
+<div id="mobileMenu"
+  class="fixed inset-0 bg-[#5e6064] text-white transform -translate-x-full 
+         transition-transform duration-500 z-50 p-8 flex flex-col">
+
+  <!-- Top Section -->
+  <div class="flex justify-between items-center mb-16">
+
+    <!-- Close Button -->
+    <button id="closeMobileMenu" class="text-2xl">✕</button>
+
+    <!-- Logo -->
+    <img src="assets/images/favicon.png" class="h-[30px]">
+
+    <!-- Book Now -->
+    <div class="text-xs tracking-widest relative
+         before:content-[''] before:block before:w-full before:h-[1px]
+         before:bg-white before:mb-1
+         after:content-[''] after:block after:w-full after:h-[1px]
+         after:bg-white after:mt-1">
+      BOOK NOW
+    </div>
+
+  </div>
+
+  <!-- Main Links -->
+  <ul class="space-y-3 text-lg">
+    <li>Our Collection</li>
+    <li class="text-white/70">Locations</li>
+    <li class="text-white/70">Offers</li>
+    <li class="text-white/70">Itineraries</li>
+    <li class="text-white/70">Dining</li>
+    <li class="text-white/70">Conservation</li>
+  </ul>
+
+  <!-- Bottom Links -->
+  <div class="mt-[57px] space-y-4 tracking-widest text-white/80 font-semibold">
+    <p class="text-sm">ABOUT US</p>
+    <p class="text-sm">FAQ</p>
+    <p class="text-sm">RATES</p>
+    <p class="text-sm">GALLERY</p>
+    <p class="text-sm">PRESS</p>
+    <p class="text-sm">STORIES</p>
+    <p class="text-sm">CONTACT US</p>
+  </div>
+
+</div>
+
+
+    <!-- sidebar code End -->
+
+
+</header>
+
+
+<section>
+
+    <div class="bg-[url('imagess/header.jpg')] bg-cover bg-no-repeat bg-center bg-[length:100%_100%] h-full " style="background-image: url(assets/images/header.jpg); height: 100vh;" >
+
+<div class="flex justify-center items-end h-full pb-[68px] gap-[7px] ">
+    <div >
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11 21.5C16.799 21.5 21.5 16.799 21.5 11C21.5 5.20101 16.799 0.5 11 0.5C5.20101 0.5 0.5 5.20101 0.5 11C0.5 16.799 5.20101 21.5 11 21.5Z" stroke="white" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.9 6.8L15.2 11L8.9 15.2V6.8Z" stroke="white" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+        
+        <path d="M11 21.5C16.799 21.5 21.5 16.799 21.5 11C21.5 5.20101 16.799 0.5 11 0.5C5.20101 0.5 0.5 5.20101 0.5 11C0.5 16.799 5.20101 21.5 11 21.5Z" stroke="white" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M8.9 6.8L15.2 11L8.9 15.2V6.8Z" stroke="white" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    
+</div>
+
+<div>
+
+    <p class="text-xl text-white uppercase font-semibold">watch full video</p>
+    
+</div>
+</div>
+    </div>
+
+
+</section>
+
+
+<section class="bg-[#E8DCCB] lg:py-24 md:py-16 sm:py-12 max-sm:pt-16 max-sm:pb-8 overflow-hidden">
+
+  <div class="max-w-[1400px] mx-auto text-center">
+      
+      <div class="flex justify-center mb-2">
+        <img src="assets/black-icon.png" alt="" class="">
+    </div>
+        
+    <!-- Heading -->
+    <h2 class="sm:text-4xl text-2xl font-[100] text-[#6C6969] sm:mb-16 mb-8">
+      Discover Our Collection
+    </h2>
+
+    <div class="relative">
+
+      <div class="swiper mySwiper">
+
+        <div class="swiper-wrapper">
+
+          <!-- Slide 1 -->
+          <div class="swiper-slide">
+            <div class="relative border border-[#cfc1ad] p-[6px] bg-white">
+              <img src="assets/carousal-images/img-1.png"
+                   class="w-full h-[520px] object-cover">
+
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent 
+                          flex flex-col justify-end items-center pb-10 text-white">
+                <h3 class="text-2xl font-serif mb-4">
+                  Hemingways Nairobi
+                </h3>
+
+                <a href="#"
+                  class="inline-block text-[11px] tracking-[3px] relative
+                         before:content-[''] before:block before:w-[80px] before:h-[1px]
+                         before:bg-white before:mb-2
+                         after:content-[''] after:block after:w-[80px] after:h-[1px]
+                         after:bg-white after:mt-2">
+                  EXPLORE
+                </a>
+              </div>
+            </div>
+          </div>
+
+           <!-- Slide 2 -->
+          <div class="swiper-slide">
+            <div class="relative border border-[#cfc1ad] p-[6px] bg-white">
+              <img src="assets/carousal-images/img-2.png"
+                   class="w-full h-[520px] object-cover">
+
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent 
+                          flex flex-col justify-end items-center pb-10 text-white">
+                <h3 class="text-2xl font-serif mb-4">
+                  Hemingways Nairobi
+                </h3>
+
+                <a href="#"
+                  class="inline-block text-[11px] tracking-[3px] relative
+                         before:content-[''] before:block before:w-[80px] before:h-[1px]
+                         before:bg-white before:mb-2
+                         after:content-[''] after:block after:w-[80px] after:h-[1px]
+                         after:bg-white after:mt-2">
+                  EXPLORE
+                </a>
+              </div>
+            </div>
+          </div>
+
+           <!-- Slide 3 -->
+          <div class="swiper-slide">
+            <div class="relative border border-[#cfc1ad] p-[6px] bg-white">
+              <img src="assets/carousal-images/img-3.png"
+                   class="w-full h-[520px] object-cover">
+
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent 
+                          flex flex-col justify-end items-center pb-10 text-white">
+                <h3 class="text-2xl font-serif mb-4">
+                  Hemingways Nairobi
+                </h3>
+
+                <a href="#"
+                  class="inline-block text-[11px] tracking-[3px] relative
+                         before:content-[''] before:block before:w-[80px] before:h-[1px]
+                         before:bg-white before:mb-2
+                         after:content-[''] after:block after:w-[80px] after:h-[1px]
+                         after:bg-white after:mt-2">
+                  EXPLORE
+                </a>
+              </div>
+            </div>
+          </div>
+
+           <!-- Slide 4 -->
+          <div class="swiper-slide">
+            <div class="relative border border-[#cfc1ad] p-[6px] bg-white">
+              <img src="assets/carousal-images/img-1.png"
+                   class="w-full h-[520px] object-cover">
+
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent 
+                          flex flex-col justify-end items-center pb-10 text-white">
+                <h3 class="text-2xl font-serif mb-4">
+                  Hemingways Nairobi
+                </h3>
+
+                <a href="#"
+                  class="inline-block text-[11px] tracking-[3px] relative
+                         before:content-[''] before:block before:w-[80px] before:h-[1px]
+                         before:bg-white before:mb-2
+                         after:content-[''] after:block after:w-[80px] after:h-[1px]
+                         after:bg-white after:mt-2">
+                  EXPLORE
+                </a>
+              </div>
+            </div>
+          </div>
+
+           <!-- Slide 5 -->
+          <div class="swiper-slide">
+            <div class="relative border border-[#cfc1ad] p-[6px] bg-white">
+              <img src="assets/carousal-images/img-2.png"
+                   class="w-full h-[520px] object-cover">
+
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent 
+                          flex flex-col justify-end items-center pb-10 text-white">
+                <h3 class="text-2xl font-serif mb-4">
+                  Hemingways Nairobi
+                </h3>
+
+                <a href="#"
+                  class="inline-block text-[11px] tracking-[3px] relative
+                         before:content-[''] before:block before:w-[80px] before:h-[1px]
+                         before:bg-white before:mb-2
+                         after:content-[''] after:block after:w-[80px] after:h-[1px]
+                         after:bg-white after:mt-2">
+                  EXPLORE
+                </a>
+              </div>
+            </div>
+          </div>
+
+           <!-- Slide 6 -->
+          <div class="swiper-slide">
+            <div class="relative border border-[#cfc1ad] p-[6px] bg-white">
+              <img src="assets/carousal-images/img-3.png"
+                   class="w-full h-[520px] object-cover">
+
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent 
+                          flex flex-col justify-end items-center pb-10 text-white">
+                <h3 class="text-2xl font-serif mb-4">
+                  Hemingways Nairobi
+                </h3>
+
+                <a href="#"
+                  class="inline-block text-[11px] tracking-[3px] relative
+                         before:content-[''] before:block before:w-[80px] before:h-[1px]
+                         before:bg-white before:mb-2
+                         after:content-[''] after:block after:w-[80px] after:h-[1px]
+                         after:bg-white after:mt-2">
+                  EXPLORE
+                </a>
+              </div>
+            </div>
+          </div>
+         
+
+        </div>
+
+      </div>
+
+
+      <svg class="swiper-button-prev !text-[#6C6969]" width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20.3 10.4L10.4 17L20.3 23.6M0.499998 17C0.499998 26.1127 7.8873 33.5 17 33.5C26.1127 33.5 33.5 26.1127 33.5 17C33.5 7.8873 26.1127 0.5 17 0.5C7.8873 0.5 0.499998 7.8873 0.499998 17Z" stroke="#56575C" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+
+      <svg class="swiper-button-next !text-[#6C6969]" width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M17 33.5C26.1127 33.5 33.5 26.1127 33.5 17C33.5 7.8873 26.1127 0.5 17 0.5C7.8873 0.5 0.5 7.8873 0.5 17C0.5 26.1127 7.8873 33.5 17 33.5Z" fill="#213A34" fill-opacity="0.16"/>
+<path d="M13.7 10.4L23.6 17L13.7 23.6M33.5 17C33.5 26.1127 26.1127 33.5 17 33.5C7.8873 33.5 0.5 26.1127 0.5 17C0.5 7.8873 7.8873 0.5 17 0.5C26.1127 0.5 33.5 7.8873 33.5 17Z" stroke="#56575C" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+
+    </div>
+
+    <div class="mt-10 text-[#6C6969] text-2xl font-serif tracking-[3px]">
+      <span id="currentSlide">01</span>/<span id="totalSlides">03</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="bg-[#E8DCCB] md:py-20 sm:py-14 py-10 relative overflow-hidden">
+
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Small Label -->
+    <p class="text-xl tracking-widest text-gray-600 mb-6">
+      OUR IMPACT
+    </p>
+
+    <!-- Heading -->
+    <h2 class="text-2xl sm:text-4xl md:text-5xl text-[#6C6969] leading-tight max-w-3xl font-[100]">
+      We Put In Some <span class="italic text-[#6C6990]" >Conservation</span> Place Holder Text To Show You How A Filled Out Page Might Look In This Space
+    </h2>
+
+   <!-- Button -->
+<div class="mt-8 text-left">
+  <a href="#"
+    class="inline-block text-xs tracking-widest uppercase text-[#56575C] relative
+           before:content-[''] before:block before:w-[85px] before:h-[1px]
+           before:bg-[#56575C] before:mb-2
+           after:content-[''] after:block after:w-[85px] after:h-[1px]
+           after:bg-[#56575C] after:mt-2 font-bold text-sm">
+    learn more
+  </a>
+</div>
+
+
+    <!-- Images Wrapper -->
+    <div class="relative mt-0">
+
+      <!-- Main Large Image -->
+      <div class="lg:w-[70%]">
+        <img src="assets/our-impact/impact1.png"
+          class="w-full lg:w-[533px] h-[333px] object-cover shadow-md relative lg:left-[33%] max-lg:mt-4">
+      </div>
+
+      <!-- Overlapping Image -->
+      <div class="lg:absolute top-[-40px] right-0 lg:w-[35%] w-full max-lg:mt-4">
+        <img src="assets/our-impact/impact2.png"
+          class="w-full lg:w-[293px] h-[295px] object-cover shadow-lg">
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Optional Decorative Background Pattern -->
+  <div class="absolute right-[500px] top-[200px] text-[200px] pointer-events-none max-lg:hidden">
+    <img src="assets/our-impact/vector.png" alt="">
+  </div>
+
+</section>
+
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("overlay");
+const hamburgerIcon = document.getElementById("hamburgerIcon");
+const closeIcon = document.getElementById("closeIcon");
+
+let isOpen = false;
+
+menuBtn.addEventListener("click", () => {
+  if (!isOpen) {
+    sidebar.classList.remove("translate-x-full");
+    overlay.classList.remove("opacity-0", "invisible");
+
+    hamburgerIcon.classList.add("opacity-0");
+    closeIcon.classList.remove("opacity-0");
+
+    isOpen = true;
+  } else {
+    closeSidebarMenu();
+  }
+});
+
+overlay.addEventListener("click", closeSidebarMenu);
+
+function closeSidebarMenu() {
+  sidebar.classList.add("translate-x-full");
+  overlay.classList.add("opacity-0", "invisible");
+
+  hamburgerIcon.classList.remove("opacity-0");
+  closeIcon.classList.add("opacity-0");
+
+  isOpen = false;
+}
+</script>
+
+
+<script>
+const swiper = new Swiper(".mySwiper", {
+  slidesPerView: "auto",
+  centeredSlides: true,
+  spaceBetween: 80,
+  loop: true,
+  speed: 900,
+
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+  },
+
+  on: {
+    init: function () {
+      document.getElementById("totalSlides").innerText =
+        this.slides.length - this.loopedSlides * 2;
+    },
+    slideChange: function () {
+      let index = this.realIndex + 1;
+      document.getElementById("currentSlide").innerText =
+        index < 10 ? "0" + index : index;
+    },
+  },
+});
+</script>
+
+
+<script>
+const navbar = document.getElementById("navbar");
+const navLogo = document.getElementById("navLogo");
+
+function handleNavbarState() {
+
+  if (window.scrollY > 0) {
+    navbar.classList.remove("bg-transparent");
+    navbar.classList.add("bg-[#5e6064]", "shadow-md");
+    navLogo.src = "assets/images/favicon.png";
+  } else {
+    navbar.classList.remove("bg-[#5e6064]", "shadow-md");
+    navbar.classList.add("bg-transparent");
+    navLogo.src = "assets/images/header-text.png";
+  }
+
+}
+
+// Run on scroll
+window.addEventListener("scroll", handleNavbarState);
+
+// Run immediately on page load
+window.addEventListener("load", handleNavbarState);
+</script>
+
+
+
+<script>
+const mobileMenu = document.getElementById("mobileMenu");
+const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+const closeMobileMenu = document.getElementById("closeMobileMenu");
+
+mobileMenuBtn.addEventListener("click", () => {
+  mobileMenu.classList.remove("-translate-x-full");
+});
+
+closeMobileMenu.addEventListener("click", () => {
+  mobileMenu.classList.add("-translate-x-full");
+});
+</script>
+
+
+
+
+
+</body>
+</html>
